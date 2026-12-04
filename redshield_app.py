@@ -1,11 +1,4 @@
-"""
-RedShield · Cajathon 2026 · Eje 3 (Descubrir redes de riesgo ocultas)
-Ejecutar:  python -m streamlit run redshield_app.py
 
-Todos los datos de la demostración son SINTÉTICOS.
-El sistema no acusa a nadie: la prioridad ordena qué revisar primero y toda
-decisión que afecte a una persona la toma un analista.
-"""
 import json
 import math
 import os
@@ -22,7 +15,7 @@ from pyvis.network import Network
 import redshield_core as rc
 import redshield_validacion as rv
 
-st.set_page_config(page_title="RedShield", page_icon="🛡️", layout="wide")
+st.set_page_config(page_title="Simulador_de_banca",, layout="wide")
 
 # ------------------------------------------------------------------ identidad visual (Canva)
 C = dict(rojo="#fc4f4f", naranja="#ff8a62", amarillo="#f5d66f", verde="#96f0a8", lila="#c4a1ff",

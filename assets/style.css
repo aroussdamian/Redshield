@@ -15,7 +15,7 @@ h1, h2, h3, h4, .hero-t, .k-v, .logo, .sec-h {
 
 /* Fondo oscuro único y continuo con haces de luz suaves */
 .stApp {
-  background-color: #080713;
+  background-color: rgba(8, 7, 19, 0.78);
   background-image:
     radial-gradient(ellipse 68% 44% at 80% -6%, rgba(196, 161, 255, 0.22) 0%, rgba(110, 231, 216, 0.06) 42%, transparent 74%),
     radial-gradient(ellipse 55% 38% at 20% 52%, rgba(138, 180, 255, 0.09) 0%, transparent 65%),
@@ -302,4 +302,17 @@ h1, h2, h3, h4, .sec-h, .k-v, .logo, .qcard-id, .ev b {
 @media (prefers-reduced-motion: reduce) {
   *, .rs-splash { animation: none !important; transition: none !important; }
   .rs-splash { display: none; }
+}
+/* Fondo global de partículas moradas en toda la página */
+#rs-global-particles {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+[data-testid="stAppViewContainer"], [data-testid="stMain"] {
+  position: relative;
+  z-index: 1;
 }

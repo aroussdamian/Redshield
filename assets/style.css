@@ -13,13 +13,22 @@ h1, h2, h3, h4, .hero-t, .k-v, .logo, .sec-h {
   font-variant-numeric: tabular-nums;
 }
 
-/* Fondo oscuro único y continuo con haces de luz suaves */
+html, body {
+  background-color: #080713 !important;
+}
+
+iframe {
+  background: transparent !important;
+  color-scheme: dark;
+}
+
+/* Fondo oscuro único y continuo con haces de luz suaves sobre partículas globales */
 .stApp {
-  background-color: rgba(8, 7, 19, 0.78);
+  background-color: transparent !important;
   background-image:
-    radial-gradient(ellipse 68% 44% at 80% -6%, rgba(196, 161, 255, 0.22) 0%, rgba(110, 231, 216, 0.06) 42%, transparent 74%),
-    radial-gradient(ellipse 55% 38% at 20% 52%, rgba(138, 180, 255, 0.09) 0%, transparent 65%),
-    radial-gradient(ellipse 55% 36% at 50% 104%, rgba(196, 161, 255, 0.16) 0%, transparent 68%);
+    radial-gradient(ellipse 68% 44% at 80% -6%, rgba(196, 161, 255, 0.16) 0%, rgba(110, 231, 216, 0.04) 42%, transparent 74%),
+    radial-gradient(ellipse 55% 38% at 20% 52%, rgba(138, 180, 255, 0.07) 0%, transparent 65%),
+    radial-gradient(ellipse 55% 36% at 50% 104%, rgba(196, 161, 255, 0.12) 0%, transparent 68%);
   background-attachment: fixed;
   color: #f4f3ff;
   text-shadow: 0 2px 12px rgba(4, 3, 12, 0.92);
@@ -214,6 +223,7 @@ h1, h2, h3, h4, .sec-h, .k-v, .logo, .qcard-id, .ev b {
   min-height: 2.25rem;
   font-size: .82rem;
   cursor: pointer;
+  white-space: nowrap;
   text-shadow: none;
   transition: all .18s ease;
 }
@@ -315,4 +325,5 @@ h1, h2, h3, h4, .sec-h, .k-v, .logo, .qcard-id, .ev b {
 [data-testid="stAppViewContainer"], [data-testid="stMain"] {
   position: relative;
   z-index: 1;
+  background: transparent !important;
 }
